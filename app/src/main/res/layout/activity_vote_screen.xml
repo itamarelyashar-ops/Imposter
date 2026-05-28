@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#2196F3"
+    android:orientation="vertical"
+    android:gravity="center"
+    tools:context=".VoteScreen">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/titleTv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="0dp"
+        android:layout_marginBottom="40dp"
+        android:text="Imposter Vote"
+        android:textColor="#FFFFFF"
+        android:textSize="36sp"
+        android:textStyle="bold" />
+
+    <!-- Player 1 -->
+    <Button
+        android:id="@+id/p1Btn"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:backgroundTint="#1976D2"
+        android:text="Player 1"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp" />
+
+    <!-- Player 2 -->
+    <Button
+        android:id="@+id/p2Btn"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:backgroundTint="#1976D2"
+        android:text="Player 2"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp" />
+
+    <!-- Player 3 -->
+    <Button
+        android:id="@+id/p3Btn"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:backgroundTint="#1976D2"
+        android:text="Player 3"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp" />
+
+    <!-- Player 4 -->
+    <Button
+        android:id="@+id/p4Btn"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#1976D2"
+        android:text="Player 4"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp" />
+
+</LinearLayout>

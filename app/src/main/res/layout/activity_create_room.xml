@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/createRoomLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#2196F3"
+    android:orientation="vertical"
+    android:gravity="center"
+    tools:context=".CreateRoom">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/titleTv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CREATE ROOM"
+        android:textColor="#FFFFFF"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="40dp" />
+
+
+
+    <!-- Number of Imposters -->
+    <EditText
+        android:id="@+id/numImpostersEt"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:hint="Number of Imposters"
+        android:inputType="number"
+        android:padding="10dp"
+        android:textColor="#000000"
+        android:textColorHint="#000000"
+        android:background="@android:drawable/edit_text"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Number of Rounds -->
+    <EditText
+        android:id="@+id/numRoundsEt"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:hint="Number of Rounds"
+        android:inputType="number"
+        android:padding="10dp"
+        android:textColor="#000000"
+        android:textColorHint="#000000"
+        android:background="@android:drawable/edit_text"
+        android:layout_marginBottom="20dp" />
+
+
+    <!-- Create Button -->
+    <Button
+        android:id="@+id/createBtn"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:text="Create"
+        android:textSize="18sp"
+        android:backgroundTint="#1976D2"
+        android:textColor="#FFFFFF" />
+
+    <TextView
+        android:id="@+id/waitingTv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textColor="#FFFFFF"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="40dp" />
+
+</LinearLayout>

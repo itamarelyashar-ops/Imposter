@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/gameScreenLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#2196F3"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp"
+    tools:context=".GameScreen">
+
+    <!-- Top word area (increased to 18%) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.18"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/wordText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Word"
+            android:textColor="#FFFFFF"
+            android:textSize="40dp"
+            android:textStyle="bold"
+            android:layout_margin="10dp" />
+
+        <TextView
+            android:id="@+id/youTurnText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="You:    Turn:"
+            android:textColor="#FFFFFF"
+            android:textSize="20dp"
+            android:layout_marginTop="4dp"/>
+    </LinearLayout>
+
+    <!-- Chat area (reduced to 52%) -->
+    <TextView
+        android:textColor="@color/white"
+        android:id="@+id/chatAreaContainer"
+        android:layout_width="300dp"
+        android:layout_height="0dp"
+        android:layout_weight="0.52"
+        android:textSize="50dp"
+        android:background="#1976D2"
+        android:orientation="vertical"
+        android:gravity="top|center_horizontal"
+
+
+        />
+
+    <!-- Input + Send row (10%) -->
+    <LinearLayout
+        android:layout_width="300dp"
+        android:layout_height="0dp"
+        android:layout_weight="0.1"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <EditText
+            android:id="@+id/enterWordInput"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:hint="Enter word"
+            android:inputType="text"
+            android:padding="10dp"
+            android:background="@android:drawable/edit_text"
+            android:textColor="#000000"
+            android:textColorHint="#BBDEFB" />
+
+        <Button
+            android:id="@+id/sendButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Send"
+            android:backgroundTint="#1565C0"
+            android:textColor="#FFFFFF"
+            android:layout_marginStart="10dp" />
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "799514881871",
+    "firebase_url": "https://imposter-32f04-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "imposter-32f04",
+    "storage_bucket": "imposter-32f04.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:799514881871:android:667896248719e62f411f3a",
+        "android_client_info": {
+          "package_name": "com.example.imposter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9gRITu84ZYk3QnLDCIFmaUVc33INtM6s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
